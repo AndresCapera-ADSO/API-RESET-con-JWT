@@ -1,0 +1,13 @@
+{
+  "name": "taller-jwt-node-adso",
+  "version": "1.0.0",
+  "description": "Taller Tecnico Integrado JWT, APIs REST y Codigos de Estado - SENA ADSO",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}

@@ -1,0 +1,12 @@
+{
+    "name": "sena/taller-jwt-php-adso",
+    "description": "Taller Tecnico Integrado JWT y APIs REST en PHP Nativo",
+    "require": {
+        "firebase/php-jwt": "*"
+    },
+    "config": {
+        "audit": {
+            "block-insecure": false
+        }
+    }
+}

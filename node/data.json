@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "titulo": "Configurar entorno de desarrollo SENA",
+    "completada": true
+  },
+  {
+    "id": 2,
+    "titulo": "Desarrollar API REST con JWT",
+    "completada": false
+  }
+]
